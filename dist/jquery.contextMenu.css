@@ -7,12 +7,12 @@
  * Authors: Björn Brala (SWIS.nl), Rodney Rehm, Addy Osmani (patches for FF)
  * Web: http://swisnl.github.io/jQuery-contextMenu/
  *
- * Copyright (c) 2011-2020 SWIS BV and contributors
+ * Copyright (c) 2011-2021 SWIS BV and contributors
  *
  * Licensed under
  *   MIT License http://www.opensource.org/licenses/mit-license
  *
- * Date: 2020-05-13T13:55:37.023Z
+ * Date: 2021-11-16T20:48:05.748Z
  */
 @-webkit-keyframes cm-spin {
   0% {
@@ -54,8 +54,8 @@
   font-style: normal; 
   font-weight: normal;
 
-  src: url("font/context-menu-icons.eot?33lxn");
-  src: url("font/context-menu-icons.eot?33lxn#iefix") format("embedded-opentype"), url("font/context-menu-icons.woff2?33lxn") format("woff2"), url("font/context-menu-icons.woff?33lxn") format("woff"), url("font/context-menu-icons.ttf?33lxn") format("truetype");
+  src: url("font/context-menu-icons.eot");
+  src: url("font/context-menu-icons.eot") format("embedded-opentype"), url("font/context-menu-icons.woff2") format("woff2"), url("font/context-menu-icons.woff") format("woff"), url("font/context-menu-icons.ttf") format("truetype");
 }
 
 .context-menu-icon-add:before {
