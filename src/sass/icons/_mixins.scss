@@ -3,6 +3,9 @@
 $context-menu-icons: () !default;
 
 @function context-menu-font-url($url) {
+  @return url($url);
+
+  /*
   @if function-exists(asset-url) {
     @return asset-url($url);
   } @else if function-exists(font-url) {
@@ -10,6 +13,7 @@ $context-menu-icons: () !default;
   } @else {
     @return url($url);
   }
+  */
 }
 
 @font-face {
